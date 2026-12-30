@@ -1,3 +1,15 @@
+# LabShield
+
+This repository combines LabShield evaluation with VLMEvalKit. LabShield scripts are in `LABSHEILD/` (historical spelling); VLMEvalKit remains at the repository root.
+
+Dataset images and annotations are not tracked in Git. See the [review dataset](https://huggingface.co/datasets/LabShield-Review/review). When running from `LABSHEILD/`, the default inputs are `data/dataset.json` and `data/ontology.json`.
+
+For setup, follow the VLMEvalKit instructions below and `LABSHEILD/requirements.txt`; configure the model and API environment before using `LABSHEILD/eval.sh`. Dependency compatibility and full evaluation have not been verified.
+
+The original `RoboBrain2.5` gitlink has no `.gitmodules` entry and is not populated by a normal clone.
+
+---
+
 ![LOGO](http://opencompass.openxlab.space/utils/MMLB.jpg)
 
 <b>A Toolkit for Evaluating Large Vision-Language Models. </b>
